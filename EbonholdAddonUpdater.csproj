@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>EbonholdAddonUpdater</AssemblyName>
+    <ApplicationIcon>icon.ico</ApplicationIcon>
+    <Product>Ebonhold Addon Updater</Product>
+    <AssemblyTitle>Ebonhold Addon Updater</AssemblyTitle>
+    <Company>Project Ebonhold Community</Company>
+    <Description>Keeps WoW 3.3.5 addons for Project Ebonhold up to date from GitHub and Warperia.</Description>
+    <Copyright>Project Ebonhold Community</Copyright>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+  </PropertyGroup>
+
+</Project>
